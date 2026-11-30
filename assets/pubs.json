@@ -133,12 +133,12 @@
     ]
   },
   {
-    "year": 2025,
+    "year": 2026,
     "title": "Fine-grained and Cyclical Noisy Label Cleaning Method with Visual-Language Model",
     "authors": "Qian Zhang, Ge Jin, Filipe R. Cordeiro, Zihan Wei, Yingwen Zhu, Qiu Chen",
-    "venue": "Under Review at Knowledge-Based Systems",
+    "venue": "Knowledge-Based Systems",
     "links": {
-      "pdf": ""
+      "pdf": "https://doi.org/10.1016/j.knosys.2026.117379"
     },
     "tags": [
       "Noisy Label Learning/Trustworthy AI(噪声标签学习/可信AI)"
