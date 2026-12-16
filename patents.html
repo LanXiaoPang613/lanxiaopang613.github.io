@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Patents | Qian Zhang</title>
+  <style>
+    :root{--bg:#0b0d10;--card:#12151a;--text:#e6e6e6;--muted:#a7b0bb;--accent:#6aa9ff;--border:rgba(255,255,255,.08);--shadow:0 10px 30px rgba(0,0,0,.35);--radius:18px;--maxw:1500px;}
+    @media (prefers-color-scheme: light){:root{--bg:#f6f7fb;--card:#fff;--text:#0d1117;--muted:#5a6572;--accent:#1f6feb;--border:rgba(0,0,0,.08);--shadow:0 8px 20px rgba(0,0,0,.08);}}
+    *{box-sizing:border-box;} body{margin:0;font-family:system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--text);line-height:1.7;}
+    a{color:var(--accent);text-decoration:none;} a:hover{text-decoration:underline;}
+    nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(8px);background:color-mix(in oklab,var(--bg) 80%,transparent);border-bottom:1px solid var(--border);}
+    .nav-inner{max-width:var(--maxw);margin:0 auto;padding:10px 18px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between;}
+    .nav-links{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;} .nav-links a{padding:6px 10px;border-radius:999px;}
+                                                                     /* 当前页面高亮 */
+.nav-links a.active{
+  background: color-mix(in oklab, var(--accent) 22%, transparent);
+  border: 1px solid color-mix(in oklab, var(--accent) 55%, transparent);
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* sticky 后的背景/阴影更明显 */
+nav.nav-scrolled{
+  background: color-mix(in oklab, var(--bg) 92%, transparent);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  border-bottom-color: color-mix(in oklab, var(--border) 85%, transparent);
+}
+
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px 18px 70px;}
+    .card{background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow);border-radius:var(--radius);padding:18px;margin-top:18px;}
+    h2{font-size:20px;margin:6px 0 12px 0;display:flex;align-items:center;gap:8px;} h2::after{content:"";height:1px;flex:1;background:var(--border);}
+    .item{padding:12px 0;border-top:1px dashed var(--border);} .item:first-child{border-top:none;padding-top:0;}
+    .item-title{font-weight:600;margin-bottom:4px;} .item-meta{color:var(--muted);font-size:14px;}
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <div style="font-weight:700;">Qian Zhang(张迁)</div>
+      <div class="nav-links">
+        <a href="index.html">Profile(简介)</a>
+
+        <a href="publications.html">Publications(论文)</a>
+        <a href="grants.html">Grants(项目)</a>
+        <a href="patents.html">Patents(专利)</a>
+        <a href="services.html">Academic Service(学术服务)</a>
+        <a href="awards.html">Awards(奖项)</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <section class="card" id="patents">
+      <h2>Patents(专利)</h2>
+      <p class="item-meta">张迁为第一发明人的发明专利，依据专利证书及申请通知书整理。</p>
+      <div class="item"><div class="item-title">一种基于类别均衡及交叉合并策略的噪声标签学习方法</div><div class="item-meta">已授权 · 申请号：202311277266.6 · 申请日：2023-09-28 · 授权公告日：2024-08-02</div></div>
+      <div class="item"><div class="item-title">一种基于过采样策略的带噪标签图片样本筛选学习方法及系统</div><div class="item-meta">已授权 · 申请号：202311415172.0 · 申请日：2023-10-27 · 授权公告日：2024-11-01</div></div>
+      <div class="item"><div class="item-title">一种基于对比损失的两步骤带噪标签样本学习方法</div><div class="item-meta">已授权 · 申请号：202410151324.9 · 申请日：2024-02-02 · 授权公告日：2024-11-22</div></div>
+      <div class="item"><div class="item-title">基于均衡选择及对比学习的含噪声标签图像学习方法与系统</div><div class="item-meta">已授权 · 申请号：202410281796.6 · 申请日：2024-03-13 · 授权公告日：2024-11-22</div></div>
+      <div class="item"><div class="item-title">一种基于视觉语言模型和细粒度扩充策略的噪声标签清洗方法</div><div class="item-meta">已进入实质审查 · 申请号：202510302724.X · 申请日：2025-03-14</div></div>
+      <div class="item"><div class="item-title">一种基于噪声标签筛选的图像分类方法和系统</div><div class="item-meta">已进入实质审查 · 申请号：202610469986.X · 申请日：2026-04-10</div></div>
+      <div class="item"><div class="item-title">基于历史模型聚合与趋势感知噪声校准的含噪标签图像分类方法</div><div class="item-meta">已受理 · 申请号：202611792465.4 · 申请日：2026-11-13</div></div>
+      <div class="item"><div class="item-title">一种基于预测惊奇度退火双尾损失的含噪标签图像分类方法</div><div class="item-meta">已受理 · 申请号：202611798113.X · 申请日：2026-11-13</div></div>
+    </section>
+  </div>
+<script>
+(function setActiveNav(){
+  // 取最后一段路径，并去掉空/斜杠
+  let path = location.pathname.split("/").filter(Boolean).pop() || "index.html";
+
+  // 允许没有 .html 的形式
+  const pathNoExt = path.replace(/\.html$/i, "");
+
+  document.querySelectorAll(".nav-links a").forEach(a=>{
+    let href = a.getAttribute("href") || "";
+    href = href.split("?")[0].split("#")[0];  // 去 query/hash
+    const hrefNoExt = href.replace(/\.html$/i, "");
+
+    if (href === path || hrefNoExt === pathNoExt) {
+      a.classList.add("active");
+    }
+  });
+})();
+</script>
+
+
+</body>
+</html>
