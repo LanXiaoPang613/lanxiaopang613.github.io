@@ -1,4 +1,5 @@
 [
+
  {
     "year": 2027,
     "title": "面向开放教育的计算机视觉课程项目化与AIGC协同教学模式设计 (Project-Based and AIGC-Collaborative Teaching Model Design for the Computer Vision Course in Open Education)",
@@ -133,7 +134,7 @@
     ]
   },
   {
-    "year": 2026,
+    "year": 2027,
     "title": "Fine-grained and Cyclical Noisy Label Cleaning Method with Visual-Language Model",
     "authors": "Qian Zhang, Ge Jin, Filipe R. Cordeiro, Zihan Wei, Yingwen Zhu, Qiu Chen",
     "venue": "Knowledge-Based Systems",
